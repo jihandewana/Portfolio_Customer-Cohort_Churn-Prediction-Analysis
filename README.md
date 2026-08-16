@@ -110,3 +110,7 @@ jupyter notebook
 ## 📜 License
 
 Distributed under the MIT License.
+
+## 📓 Kaggle Notebook
+
+[View Interactive Notebook on Kaggle](https://www.kaggle.com/code/jihandewana/customer-churn-cohort-analysis)
