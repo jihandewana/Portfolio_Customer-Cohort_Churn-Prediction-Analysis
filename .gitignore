@@ -1,0 +1,29 @@
+# Python / Jupyter Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Python Cache & Byte-code
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Data Files & Storage (Best practice: do not upload raw data/databases)
+data/*.csv
+data/*.xlsx
+*.sqlite3
+*.db
+
+# OS / IDE Specific Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Environment / Secret Keys
+.env
